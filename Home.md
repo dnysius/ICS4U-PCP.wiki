@@ -12,25 +12,25 @@ The motivation for our objective comes from our previous positive experiences wi
 
 ## Languages
 
-	Scripting will be done in the Unity Game Engine, using C# and JavaScript where necessary, working along with the built-in assets and functionalities within the engine.
-	Apart from needing to be fluent to an extent in C# and JavaScript, understanding Unity's methods and classes within their collection of scripts is crucial to the success of developing a seamless game play experience and efficient workflow.
+Scripting will be done in the Unity Game Engine, using C# and JavaScript where necessary, working along with the built-in assets and functionalities within the engine.
+Apart from needing to be fluent to an extent in C# and JavaScript, understanding Unity's methods and classes within their collection of scripts is crucial to the success of developing a seamless game play experience and efficient workflow.
 
 ## Technology
 Indicate what technology you plan to explore/use:
 
-	The controllers required for the game will simply be the keyboard and mouse, as well as a computer monitor and speakers for audio and video components.
+The controllers required for the game will simply be the keyboard and mouse, as well as a computer monitor and speakers for audio and video components.
 The IDEs to be used are Microsoft's Visual Studio 2015 (Community Edition) for C#/JavaScript, MonoDevelop (built into Unity) for JavaScript, and Unity for the development using the game engine. Version Control will be handled using git and/or github. 
-	In order to implement multiplayer into our game, we intend to use the Photon Unity 3D Network, a plugin made specifically for the Unity engine that allows client to server real time connections.
+In order to implement multiplayer into our game, we intend to use the Photon Unity 3D Network, a plugin made specifically for the Unity engine that allows client to server real time connections.
 
 ## Benefits
 How will you benefit from this project?
 
-	By learning C#, JavaScript, scripting in Unity, 3D modelling, and game development, we expose ourselves to tools and techniques that are commonly used in the industry, giving us experience in developing games close to the same standards as others in the market. This project will allow us to grow in our appreciation and ability to review the quality of more popular games, since we will delve deep into 
+By learning C#, JavaScript, scripting in Unity, 3D modelling, and game development, we expose ourselves to tools and techniques that are commonly used in the industry, giving us experience in developing games close to the same standards as others in the market. This project will allow us to grow in our appreciation and ability to review the quality of more popular games, since we will delve deep into 
 
 ## Foreseeable Challenges
 Indicate any challenges you foresee going into the project
 
-	Learning C# and JavaScript with a background in only Python must have a significant learning curve, due to the vast differences in syntax the languages have between each other. The 3D modelling, artwork, and animation would be a significant challenge even with the use of the game engine, because of the lack of artistic talent and the learning curve in familiarizing ourselves with the modelling environment. 
+Learning C# and JavaScript with a background in only Python must have a significant learning curve, due to the vast differences in syntax the languages have between each other. The 3D modelling, artwork, and animation would be a significant challenge even with the use of the game engine, because of the lack of artistic talent and the learning curve in familiarizing ourselves with the modelling environment. 
 
 ## High-Level Learning & Action Outline
 As best you can, provide a general outline of how you will dedicate your time from now until mid-june.  You can outline in units of weeks for now.  
